@@ -1,0 +1,77 @@
+Original saved notebook output; not a new rerun.
+
+EXP07B: HYSTERESIS-OPTIMISED ADAPTIVE LOCK-IN
+=================================================================
+Initial impedance: 153.9345 kOhm, -40.3846 deg
+Changed impedance: 99.8345 kOhm, -22.5160 deg
+Fast window: 0.270270 s | Slow window: 1.081081 s
+Update interval: 0.270270 s | Retention: 80.00%
+Thresholds: 18.0% / 10.0%
+Minimum hold: 0.8108 s | Recovery updates: 2
+Balanced pairs: 55 | Common estimates: 52
+
+FAST ESTIMATOR
+Overall complex NRMSE: 9.8844%
+Stationary complex NRMSE: 6.3688%
+Dynamic complex NRMSE: 21.4144%
+Clean stationary NRMSE: 0.008305%
+Magnitude RMSE: 9.2642 kOhm
+Phase RMSE: 4.3986 deg
+Contaminated latency down: Not settled
+Contaminated latency up: Not settled
+Clean latency down: 675.68 ms
+Clean latency up: 540.54 ms
+
+SLOW ESTIMATOR
+Overall complex NRMSE: 12.1271%
+Stationary complex NRMSE: 0.9369%
+Dynamic complex NRMSE: 32.7161%
+Clean stationary NRMSE: 0.008269%
+Magnitude RMSE: 13.6248 kOhm
+Phase RMSE: 4.5231 deg
+Contaminated latency down: 1486.49 ms
+Contaminated latency up: 1351.35 ms
+Clean latency down: 1486.49 ms
+Clean latency up: 1351.35 ms
+
+ADAPTIVE ESTIMATOR
+Overall complex NRMSE: 9.2940%
+Stationary complex NRMSE: 1.4302%
+Dynamic complex NRMSE: 24.8798%
+Clean stationary NRMSE: 0.008273%
+Magnitude RMSE: 10.4454 kOhm
+Phase RMSE: 3.4835 deg
+Contaminated latency down: 1756.76 ms
+Contaminated latency up: 1621.62 ms
+Clean latency down: 675.68 ms
+Clean latency up: 540.54 ms
+
+ADAPTIVE SWITCHING
+Overall fast-mode usage: 15.38%
+Stationary fast-mode usage: 4.55%
+Fast-mode entries: 2
+Stationary fast-mode entries: 0
+Overall NRMSE reduction vs slow: 23.36%
+Stationary NRMSE reduction vs fast: 77.54%
+Isolated 37 Hz interference error: 0.0000000000%
+
+THRESHOLD SENSITIVITY (all values in %)
+   High     Low    Overall  Stationary    Dynamic   Fast mode   Stat.fast
+   10.0000     8.0000     8.5346     3.4297    21.4144    40.3846    29.5455
+   10.0000     5.0000     9.2260     5.0977    21.4144    69.2308    63.6364
+   15.0000    10.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   15.0000    12.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   18.0000    10.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   18.0000    12.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   20.0000    10.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   20.0000    12.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   25.0000    10.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   25.0000    12.0000     9.2940     1.4302    24.8798    15.3846     4.5455
+   15.0000     8.0000     9.3005     1.4780    24.8798    17.3077     6.8182
+   18.0000     8.0000     9.3005     1.4780    24.8798    17.3077     6.8182
+   20.0000     8.0000     9.3005     1.4780    24.8798    17.3077     6.8182
+   25.0000     8.0000     9.3005     1.4780    24.8798    17.3077     6.8182
+   15.0000     5.0000     9.9127     3.9761    24.8798    44.2308    38.6364
+   18.0000     5.0000     9.9127     3.9761    24.8798    44.2308    38.6364
+   20.0000     5.0000     9.9127     3.9761    24.8798    44.2308    38.6364
+   25.0000     5.0000     9.9127     3.9761    24.8798    44.2308    38.6364

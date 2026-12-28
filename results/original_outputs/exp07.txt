@@ -1,0 +1,74 @@
+Original saved notebook output; not a new rerun.
+
+
+EXP07: ADAPTIVE DUAL-TIMESCALE LOCK-IN
+============================================================
+Probe frequency: 37.00 Hz
+Initial impedance: 153.9345 kOhm
+Initial phase: -40.3846 deg
+Changed impedance: 99.8345 kOhm
+Changed phase: -22.5160 deg
+Fast window: 0.270270 s
+Slow window: 1.081081 s
+Update interval: 0.270270 s
+Retained samples: 80.00%
+High threshold: 5.00%
+Low threshold: 2.00%
+Minimum fast-mode hold: 1.0811 s
+Completed balanced pairs: 55
+Common evaluation estimates: 52
+
+FAST ESTIMATOR
+---------------------------------------------
+Overall complex NRMSE: 9.8844%
+Stationary complex NRMSE: 6.3688%
+Dynamic complex NRMSE: 21.4144%
+Clean stationary NRMSE: 0.008305%
+Magnitude RMSE: 9.2642 kOhm
+Phase RMSE: 4.3986 deg
+Tracking latency (down): nan ms
+Tracking latency (up): nan ms
+Clean latency (down): 675.68 ms
+Clean latency (up): 540.54 ms
+
+SLOW ESTIMATOR
+---------------------------------------------
+Overall complex NRMSE: 12.1271%
+Stationary complex NRMSE: 0.9369%
+Dynamic complex NRMSE: 32.7161%
+Clean stationary NRMSE: 0.008269%
+Magnitude RMSE: 13.6248 kOhm
+Phase RMSE: 4.5231 deg
+Tracking latency (down): 1486.49 ms
+Tracking latency (up): 1351.35 ms
+Clean latency (down): 1486.49 ms
+Clean latency (up): 1351.35 ms
+
+ADAPTIVE ESTIMATOR
+---------------------------------------------
+Overall complex NRMSE: 9.8730%
+Stationary complex NRMSE: 6.3484%
+Dynamic complex NRMSE: 21.4144%
+Clean stationary NRMSE: 0.008273%
+Magnitude RMSE: 9.2474 kOhm
+Phase RMSE: 4.3966 deg
+Tracking latency (down): nan ms
+Tracking latency (up): nan ms
+Clean latency (down): 675.68 ms
+Clean latency (up): 540.54 ms
+
+ADAPTIVE SWITCHING PERFORMANCE
+---------------------------------------------
+Overall fast-mode usage: 96.15%
+Stationary fast-mode usage: 95.45%
+Fast-mode entries: 2
+Stationary fast-mode entries: 2
+
+COMPARATIVE PERFORMANCE
+---------------------------------------------
+Overall NRMSE reduction vs slow: 18.59%
+Stationary NRMSE reduction vs fast: 0.32%
+
+CO-FREQUENCY REJECTION CONTROL
+---------------------------------------------
+Isolated 37 Hz interference error: 0.0000000000%

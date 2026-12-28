@@ -1,0 +1,11 @@
+Original saved notebook output; not a new rerun.
+
+ANALYTICAL ETI REFERENCE
+Frequency: 37 Hz
+Magnitude: 153.9345 kOhm
+Phase: -40.3846 degrees
+
+LTSPICE I/Q RECONSTRUCTION
+Magnitude: 153.9313 kOhm
+Phase: -40.3858 degrees
+Complex relative error: 0.002918%

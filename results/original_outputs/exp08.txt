@@ -1,0 +1,120 @@
+Original saved notebook output; not a new rerun.
+
+
+EXP08: MODEL-BASED EEG RECOVERY
+=================================================================
+Reference impedance magnitude: 153.9345 kOhm
+Reference impedance phase: -40.3846 deg
+Probe frequency: 37.00 Hz
+Peak excitation current: 1.00 nA
+Estimation window: 1.081081 s
+Retained estimation samples: 90.00%
+Total simulation duration: 21.6216 s
+Evaluation starts at: 2.1622 s
+Evaluation samples: 72000
+True EEG peak amplitude: 53.8668 uV
+True probe peak amplitude: 157.3990 uV
+True physiological 37 Hz amplitude: 20.0000 uV
+
+PHYSICAL PARAMETER ESTIMATION
+=================================================================
+True Rct: 200.0000 kOhm
+True Cdl: 20.0000 nF
+
+CONDITION A: PROBE ONLY
+--------------------------------------------------
+Estimated impedance magnitude: 153.9682 kOhm
+Estimated impedance phase: -40.4052 deg
+Complex impedance NRMSE: 0.7018%
+Estimated Rct: 200.1278 kOhm
+Estimated Cdl: 20.0020 nF
+Rct mean relative error: 0.0639%
+Cdl mean relative error: 0.0099%
+Accepted parameter estimates: 20/20
+
+CONDITION B: FULL CONTAMINATION
+--------------------------------------------------
+Estimated impedance magnitude: 153.8551 kOhm
+Estimated impedance phase: -40.3538 deg
+Complex impedance NRMSE: 1.6915%
+Estimated Rct: 199.8428 kOhm
+Estimated Cdl: 20.0005 nF
+Rct mean relative error: 0.0786%
+Cdl mean relative error: 0.0026%
+Accepted parameter estimates: 20/20
+
+CONDITION A: PROBE-ONLY EEG RECOVERY
+===========================================================================
+Method          RMSE (uV)    NRMSE (%)     SNR (dB)    Correlation
+RAW              107.1060     434.7061     -12.7639       0.224635
+NOTCH            103.4410     419.8315     -12.4615       0.158026
+PHASOR            19.0945      77.4981       2.2142       0.790947
+RC_MODEL           0.7779       3.1572      30.0141       0.999502
+
+CONDITION B: FULL CONTAMINATION
+===========================================================================
+Method          RMSE (uV)    NRMSE (%)     SNR (dB)    Correlation
+RAW              112.9015     458.2280     -13.2216       0.213854
+NOTCH            109.4148     444.0768     -12.9492       0.149670
+PHASOR            40.5072     164.4049      -4.3183       0.520742
+RC_MODEL          35.6177     144.5601      -3.2010       0.569301
+
+CONDITION B: RECOVERY RELATIVE TO PROBE-FREE RECORDING
+===========================================================================
+Method          RMSE (uV)    NRMSE (%)     SNR (dB)    Correlation
+RAW              107.1060     246.8112      -7.8473       0.375750
+NOTCH            103.4782     238.4515      -7.5480       0.350169
+PHASOR            19.1780      44.1931       7.0929       0.914676
+RC_MODEL           1.8745       4.3196      27.2912       0.999067
+
+37 Hz PHYSIOLOGICAL COMPONENT: CONDITION A
+=====================================================================================
+Method         Amplitude(uV)    Retained(%)   Phase err(deg)   Complex err(%)
+RAW                  20.0028       100.0139           0.0032           0.0149
+NOTCH                 0.0034         0.0171          71.5277          99.9946
+PHASOR               20.0003       100.0014          -0.0001           0.0014
+RC_MODEL             20.0000       100.0002          -0.0000           0.0002
+
+37 Hz PHYSIOLOGICAL COMPONENT: CONDITION B
+=====================================================================================
+Method         Amplitude(uV)    Retained(%)   Phase err(deg)   Complex err(%)
+RAW                  20.0361       100.1806          -0.0981           0.2490
+NOTCH                 0.0058         0.0291         -17.9255          99.9723
+PHASOR               20.0336       100.1682          -0.1014           0.2443
+RC_MODEL             20.0334       100.1669          -0.1010           0.2428
+
+PROBE RECONSTRUCTION AND SUPPRESSION
+===========================================================================
+
+A: PHASOR
+----------------------------------------
+Residual probe RMS: 19.0945 uV
+Probe reconstruction NRMSE: 17.8277%
+Probe suppression: 14.9781 dB
+
+A: RC MODEL
+----------------------------------------
+Residual probe RMS: 0.7779 uV
+Probe reconstruction NRMSE: 0.7263%
+Probe suppression: 42.7780 dB
+
+B: PHASOR
+----------------------------------------
+Residual probe RMS: 19.1780 uV
+Probe reconstruction NRMSE: 17.9056%
+Probe suppression: 14.9402 dB
+
+B: RC MODEL
+----------------------------------------
+Residual probe RMS: 1.8745 uV
+Probe reconstruction NRMSE: 1.7501%
+Probe suppression: 35.1385 dB
+
+COMPARATIVE PERFORMANCE
+=================================================================
+EEG RMSE reduction, probe-only: 99.27%
+EEG RMSE reduction, full contamination: 68.45%
+Probe-related RMSE reduction: 98.25%
+RC residual improvement vs phasor: 90.23%
+37 Hz preservation using notch: 0.03%
+37 Hz preservation using RC model: 100.17%

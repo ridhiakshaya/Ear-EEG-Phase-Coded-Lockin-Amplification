@@ -1,0 +1,425 @@
+Original saved notebook output; not a new rerun.
+
+================================================================================
+EXP10: INTEGRATED ARCHITECTURE VALIDATION
+================================================================================
+Probe frequency: 37.00 Hz
+Sampling frequency: 3700 Hz
+Peak excitation current: 1.00 nA
+Nominal impedance: 153.9345 kOhm
+Nominal phase: -40.3846 deg
+Fast integration window: 0.540541 s
+Slow integration window: 1.081081 s
+Update interval: 0.540541 s
+Simulation duration: 32.4324 s
+Retained samples: 90.00%
+Evaluation starts: 3.2432 s
+High threshold: 12.00%
+Low threshold: 6.00%
+
+BALANCED WINDOW VERIFICATION
+-----------------------------------------------------------------
+Baseline maximum fast-window imbalance: 0
+Optimised maximum fast-window imbalance: 0
+Optimised maximum slow-window imbalance: 0
+
+
+================================================================================
+RUNNING INTEGRATED ROBUSTNESS TESTS
+================================================================================
+
+S1: Stationary nominal electrode
+-----------------------------------------------------------------
+Conventional    | Z NRMSE:  13.1379% | Residual:  14.3140 uV
+EXP06           | Z NRMSE:   3.6534% | Residual:   3.9397 uV
+EXP09           | Z NRMSE:   6.4663% | Residual:   6.9893 uV
+Integrated      | Z NRMSE:   6.4663% | Residual:   6.9893 uV
+
+S2: Abrupt impedance changes
+-----------------------------------------------------------------
+Conventional    | Z NRMSE:  15.8876% | Residual:  17.5080 uV
+EXP06           | Z NRMSE:   7.0559% | Residual:  10.5905 uV
+EXP09           | Z NRMSE:   8.7328% | Residual:  10.9120 uV
+Integrated      | Z NRMSE:   8.3762% | Residual:  10.7481 uV
+
+S3: Gradual impedance drift
+-----------------------------------------------------------------
+Conventional    | Z NRMSE:  17.3741% | Residual:  14.7407 uV
+EXP06           | Z NRMSE:   5.0780% | Residual:   4.4954 uV
+EXP09           | Z NRMSE:   8.5176% | Residual:   7.2405 uV
+Integrated      | Z NRMSE:   9.4238% | Residual:   7.9101 uV
+
+S4: Incorrect assumed series resistance
+-----------------------------------------------------------------
+Conventional    | Z NRMSE:  12.2091% | Residual:  14.3141 uV
+EXP06           | Z NRMSE:   3.3951% | Residual:   4.3680 uV
+EXP09           | Z NRMSE:   6.0092% | Residual:   7.1112 uV
+Integrated      | Z NRMSE:   6.0092% | Residual:   7.1112 uV
+
+S5: Additional RC relaxation branch
+-----------------------------------------------------------------
+Conventional    | Z NRMSE:  11.3334% | Residual:  14.3140 uV
+EXP06           | Z NRMSE:   3.1516% | Residual:   3.9411 uV
+EXP09           | Z NRMSE:   5.5782% | Residual:   6.9884 uV
+Integrated      | Z NRMSE:   5.5782% | Residual:   6.9884 uV
+
+S6: Combined dynamics and model mismatch
+-----------------------------------------------------------------
+Conventional    | Z NRMSE:  12.8709% | Residual:  17.4946 uV
+EXP06           | Z NRMSE:   5.6273% | Residual:  10.7491 uV
+EXP09           | Z NRMSE:   6.9880% | Residual:  10.9162 uV
+Integrated      | Z NRMSE:   6.4953% | Residual:  10.6226 uV
+
+
+====================================================================================================
+COMPLEX IMPEDANCE ESTIMATION PERFORMANCE
+====================================================================================================
+
+S1: Stationary nominal electrode
+----------------------------------------------------------------------------------------------------
+Architecture         Overall(%)    Stationary(%)     Dynamic(%)     MagRMSE(kOhm)    PhaseRMSE(deg)
+Conventional            13.1379          13.1379            nan           10.1608            6.3130
+EXP06                    3.6534           3.6534            nan            3.8802            1.5177
+EXP09                    6.4663           6.4663            nan            6.9921            2.6388
+Integrated               6.4663           6.4663            nan            6.9921            2.6388
+
+S2: Abrupt impedance changes
+----------------------------------------------------------------------------------------------------
+Architecture         Overall(%)    Stationary(%)     Dynamic(%)     MagRMSE(kOhm)    PhaseRMSE(deg)
+Conventional            15.8876          14.5082        23.1318           14.2419            6.7558
+EXP06                    7.0559           4.1175        16.4659            7.3013            2.9812
+EXP09                    8.7328           7.1028        15.8200            8.6806            3.8412
+Integrated               8.3762           7.9083        11.0239            7.8503            3.8937
+
+S3: Gradual impedance drift
+----------------------------------------------------------------------------------------------------
+Architecture         Overall(%)    Stationary(%)     Dynamic(%)     MagRMSE(kOhm)    PhaseRMSE(deg)
+Conventional            17.3741          17.7822        16.9754           12.8969            7.8628
+EXP06                    5.0780           4.9583         5.1897            4.4850            2.1240
+EXP09                    8.5176           8.6413         8.3979            7.1868            3.7526
+Integrated               9.4238           9.6050         9.2475            7.9631            4.2452
+
+S4: Incorrect assumed series resistance
+----------------------------------------------------------------------------------------------------
+Architecture         Overall(%)    Stationary(%)     Dynamic(%)     MagRMSE(kOhm)    PhaseRMSE(deg)
+Conventional            12.2091          12.2091            nan           11.0444            5.6811
+EXP06                    3.3951           3.3951            nan            3.8844            1.4090
+EXP09                    6.0092           6.0092            nan            6.9881            2.4533
+Integrated               6.0092           6.0092            nan            6.9881            2.4533
+
+S5: Additional RC relaxation branch
+----------------------------------------------------------------------------------------------------
+Architecture         Overall(%)    Stationary(%)     Dynamic(%)     MagRMSE(kOhm)    PhaseRMSE(deg)
+Conventional            11.3334          11.3334            nan           10.2520            5.4498
+EXP06                    3.1516           3.1516            nan            3.8819            1.3085
+EXP09                    5.5782           5.5782            nan            6.9917            2.2762
+Integrated               5.5782           5.5782            nan            6.9917            2.2762
+
+S6: Combined dynamics and model mismatch
+----------------------------------------------------------------------------------------------------
+Architecture         Overall(%)    Stationary(%)     Dynamic(%)     MagRMSE(kOhm)    PhaseRMSE(deg)
+Conventional            12.8709          11.6675        19.0474           14.8102            5.4718
+EXP06                    5.6273           3.3113        13.0338            8.2450            1.8029
+EXP09                    6.9880           5.7121        12.5308            9.3534            2.6718
+Integrated               6.4953           6.1353         8.5175            7.8702            2.8521
+
+
+==============================================================================================================
+CAUSAL PROBE RECONSTRUCTION AND EEG RECOVERY
+==============================================================================================================
+
+S1: Stationary nominal electrode
+--------------------------------------------------------------------------------------------------------------
+Architecture         EEG RMSE(uV)    Residual(uV)   Suppression(dB)     EEG SNR(dB)   Probe-free SNR
+Conventional              40.1462         14.3140           17.6212         -4.2449           9.8846
+EXP06                     38.0101          3.9397           28.6870         -3.7700          21.0906
+EXP09                     37.5558          6.9893           23.7783         -3.6655          16.1113
+Integrated                37.5558          6.9893           23.7783         -3.6655          16.1113
+
+S2: Abrupt impedance changes
+--------------------------------------------------------------------------------------------------------------
+Architecture         EEG RMSE(uV)    Residual(uV)   Suppression(dB)     EEG SNR(dB)   Probe-free SNR
+Conventional              41.4204         17.5080           14.9106         -4.5163           8.1352
+EXP06                     39.0177         10.5905           19.1430         -3.9972          12.5015
+EXP09                     38.6311         10.9120           18.9510         -3.9108          12.2418
+Integrated                38.1724         10.7481           19.0825         -3.8070          12.3733
+
+S3: Gradual impedance drift
+--------------------------------------------------------------------------------------------------------------
+Architecture         EEG RMSE(uV)    Residual(uV)   Suppression(dB)     EEG SNR(dB)   Probe-free SNR
+Conventional              40.3052         14.7407           15.0786         -4.2792           9.6295
+EXP06                     38.0354          4.4954           25.2553         -3.7758          19.9445
+EXP09                     37.6115          7.2405           21.1854         -3.6784          15.8045
+Integrated                37.2925          7.9101           20.4170         -3.6045          15.0362
+
+S4: Incorrect assumed series resistance
+--------------------------------------------------------------------------------------------------------------
+Architecture         EEG RMSE(uV)    Residual(uV)   Suppression(dB)     EEG SNR(dB)   Probe-free SNR
+Conventional              40.1459         14.3141           18.2580         -4.2448           9.8846
+EXP06                     38.0667          4.3680           28.4292         -3.7829          20.1942
+EXP09                     37.5812          7.1112           24.2658         -3.6714          15.9611
+Integrated                37.5812          7.1112           24.2658         -3.6714          15.9611
+
+S5: Additional RC relaxation branch
+--------------------------------------------------------------------------------------------------------------
+Architecture         EEG RMSE(uV)    Residual(uV)   Suppression(dB)     EEG SNR(dB)   Probe-free SNR
+Conventional              40.1462         14.3140           18.9045         -4.2449           9.8846
+EXP06                     38.0062          3.9411           29.9683         -3.7691          21.0875
+EXP09                     37.5560          6.9884           25.0632         -3.6656          16.1123
+Integrated                37.5560          6.9884           25.0632         -3.6656          16.1123
+
+S6: Combined dynamics and model mismatch
+--------------------------------------------------------------------------------------------------------------
+Architecture         EEG RMSE(uV)    Residual(uV)   Suppression(dB)     EEG SNR(dB)   Probe-free SNR
+Conventional              41.4163         17.4946           16.8148         -4.5154           8.1418
+EXP06                     39.2036         10.7491           20.9095         -4.0385          12.3724
+EXP09                     38.5697         10.9162           20.8441         -3.8969          12.2385
+Integrated                38.1987         10.6226           21.0809         -3.8130          12.4753
+
+
+=========================================================================================================
+PHYSIOLOGICAL 37 Hz PRESERVATION
+=========================================================================================================
+
+S1: Stationary nominal electrode
+---------------------------------------------------------------------------------------------------------
+Architecture         Amplitude(uV)    Retained(%)    Phase error    Complex err(%)   Waveform err(%)
+Conventional                0.0001         0.0007      -119.4389          100.0003          100.0007
+EXP06                      20.0000       100.0000        -0.0000            0.0000            0.0000
+EXP09                      20.0000       100.0000         0.0000            0.0000            0.0000
+Integrated                 20.0000       100.0000         0.0000            0.0000            0.0000
+
+S2: Abrupt impedance changes
+---------------------------------------------------------------------------------------------------------
+Architecture         Amplitude(uV)    Retained(%)    Phase error    Complex err(%)   Waveform err(%)
+Conventional                0.0004         0.0019       -33.6185           99.9984           99.9992
+EXP06                      20.0000       100.0000         0.0000            0.0000            0.0000
+EXP09                      20.0000       100.0000        -0.0000            0.0000            0.0000
+Integrated                 20.0000       100.0000         0.0000            0.0000            0.0000
+
+S3: Gradual impedance drift
+---------------------------------------------------------------------------------------------------------
+Architecture         Amplitude(uV)    Retained(%)    Phase error    Complex err(%)   Waveform err(%)
+Conventional                0.0019         0.0093       -96.5497          100.0011          100.0017
+EXP06                      20.0000       100.0000         0.0000            0.0000            0.0000
+EXP09                      20.0000       100.0000        -0.0000            0.0000            0.0000
+Integrated                 20.0000       100.0000         0.0000            0.0000            0.0000
+
+S4: Incorrect assumed series resistance
+---------------------------------------------------------------------------------------------------------
+Architecture         Amplitude(uV)    Retained(%)    Phase error    Complex err(%)   Waveform err(%)
+Conventional                0.0001         0.0005      -107.6256          100.0002          100.0004
+EXP06                      20.0000       100.0000        -0.0000            0.0000            0.0000
+EXP09                      20.0000       100.0000         0.0000            0.0000            0.0000
+Integrated                 20.0000       100.0000         0.0000            0.0000            0.0000
+
+S5: Additional RC relaxation branch
+---------------------------------------------------------------------------------------------------------
+Architecture         Amplitude(uV)    Retained(%)    Phase error    Complex err(%)   Waveform err(%)
+Conventional                0.0001         0.0005      -116.8003          100.0002          100.0005
+EXP06                      20.0000       100.0000         0.0000            0.0000            0.0000
+EXP09                      20.0000       100.0000         0.0000            0.0000            0.0000
+Integrated                 20.0000       100.0000         0.0000            0.0000            0.0000
+
+S6: Combined dynamics and model mismatch
+---------------------------------------------------------------------------------------------------------
+Architecture         Amplitude(uV)    Retained(%)    Phase error    Complex err(%)   Waveform err(%)
+Conventional                0.0003         0.0017       -55.2451           99.9990           99.9998
+EXP06                      20.0000       100.0000        -0.0000            0.0000            0.0000
+EXP09                      20.0000       100.0000         0.0000            0.0000            0.0000
+Integrated                 20.0000       100.0000         0.0000            0.0000            0.0000
+
+
+================================================================================
+DYNAMIC TRACKING PERFORMANCE
+================================================================================
+
+S2: Abrupt impedance changes
+--------------------------------------------------------------------------------
+Architecture          Down latency(ms)      Up latency(ms)
+Conventional                       nan                 nan
+EXP06                          1891.89             1621.62
+EXP09                          5675.68             1621.62
+Integrated                     5135.14             1081.08
+
+S6: Combined dynamics and model mismatch
+--------------------------------------------------------------------------------
+Architecture          Down latency(ms)      Up latency(ms)
+Conventional                       nan                 nan
+EXP06                          1891.89             1621.62
+EXP09                          1351.35             1621.62
+Integrated                     1351.35             1081.08
+
+Latency criterion: two consecutive updates within 10% complex error.
+NaN indicates that the criterion was not reached.
+
+
+===============================================================================================
+ADAPTIVE SWITCHING PERFORMANCE
+===============================================================================================
+Scenario        Fast usage(%)     Stationary fast(%)     Dynamic fast(%)       Accepted(%)
+S1                     0.0000                 0.0000                 nan          100.0000
+S2                    76.3636                72.3404            100.0000          100.0000
+S3                    78.1818                68.9655             88.4615          100.0000
+S4                     0.0000                 0.0000                 nan          100.0000
+S5                     0.0000                 0.0000                 nan          100.0000
+S6                    56.3636                48.9362            100.0000          100.0000
+
+
+================================================================================
+ISOLATED CO-FREQUENCY REJECTION CONTROL
+================================================================================
+Conventional     | Fast error: 12.9925356107% | Slow error: 12.9925356107%
+EXP06            | Fast error: 0.0000000000% | Slow error: 0.0000000000%
+EXP09            | Fast error: 0.0000000000% | Slow error: 0.0000000000%
+Integrated       | Fast error: 0.0000000000% | Slow error: 0.0000000000%
+
+
+=====================================================================================
+INTERFERENCE-FREE PHYSICAL MODEL CONTROL
+=====================================================================================
+S1    | Clean Z NRMSE:  0.002019% | Clean residual:  0.002180 uV
+S2    | Clean Z NRMSE:  3.251922% | Clean residual:  8.342804 uV
+S3    | Clean Z NRMSE:  1.440981% | Clean residual:  1.851240 uV
+S4    | Clean Z NRMSE:  0.001876% | Clean residual:  1.338624 uV
+S5    | Clean Z NRMSE:  0.001770% | Clean residual:  0.053544 uV
+S6    | Clean Z NRMSE:  2.607104% | Clean residual:  8.426576 uV
+
+
+=====================================================================================
+NOTCH FILTER VS INTEGRATED ARCHITECTURE
+=====================================================================================
+
+S1: Stationary nominal electrode
+Notch probe-free RMSE: 82.1759 uV
+Integrated probe-free RMSE: 6.9893 uV
+Notch physiological retention: 0.0085%
+Integrated physiological retention: 100.0000%
+
+S2: Abrupt impedance changes
+Notch probe-free RMSE: 73.8765 uV
+Integrated probe-free RMSE: 10.7481 uV
+Notch physiological retention: 0.0085%
+Integrated physiological retention: 100.0000%
+
+S3: Gradual impedance drift
+Notch probe-free RMSE: 63.8147 uV
+Integrated probe-free RMSE: 7.9101 uV
+Notch physiological retention: 0.0085%
+Integrated physiological retention: 100.0000%
+
+S4: Incorrect assumed series resistance
+Notch probe-free RMSE: 88.2574 uV
+Integrated probe-free RMSE: 7.1112 uV
+Notch physiological retention: 0.0085%
+Integrated physiological retention: 100.0000%
+
+S5: Additional RC relaxation branch
+Notch probe-free RMSE: 94.8976 uV
+Integrated probe-free RMSE: 6.9884 uV
+Notch physiological retention: 0.0085%
+Integrated physiological retention: 100.0000%
+
+S6: Combined dynamics and model mismatch
+Notch probe-free RMSE: 91.2881 uV
+Integrated probe-free RMSE: 10.6226 uV
+Notch physiological retention: 0.0085%
+Integrated physiological retention: 100.0000%
+
+
+====================================================================================================
+INTEGRATED ARCHITECTURE: COMPARATIVE PERFORMANCE
+====================================================================================================
+Scenario       Z vs Conv(%)     Z vs EXP06(%)     Z vs EXP09(%)    Residual vs EXP06(%)
+S1                  50.7810          -76.9975            0.0000                -77.4056
+S2                  47.2786          -18.7114            4.0834                 -1.4876
+S3                  45.7596          -85.5805          -10.6385                -75.9609
+S4                  50.7810          -76.9975            0.0000                -62.8017
+S5                  50.7810          -76.9973            0.0000                -77.3203
+S6                  49.5350          -15.4247            7.0512                  1.1770
+
+Positive reduction = improvement.
+Negative reduction = deterioration.
+
+
+================================================================================
+INDEPENDENT DYNAMIC MONTE CARLO VALIDATION
+================================================================================
+Completed 10/30 trials
+Completed 20/30 trials
+Completed 30/30 trials
+
+
+=====================================================================================
+DYNAMIC MONTE CARLO STATISTICAL SUMMARY
+=====================================================================================
+
+S2: Abrupt impedance changes
+-------------------------------------------------------------------------------------
+
+Metric: NRMSE
+Fixed mean: 6.4791
+Adaptive mean: 4.2466
+Mean reduction: 34.46%
+Trials favouring adaptive: 96.67%
+Mean paired improvement: 2.2325
+95% bootstrap CI: [1.8183, 2.5651]
+
+Metric: dynamic
+Fixed mean: 16.9167
+Adaptive mean: 9.6477
+Mean reduction: 42.97%
+Trials favouring adaptive: 100.00%
+Mean paired improvement: 7.2690
+95% bootstrap CI: [6.8372, 7.5948]
+
+Metric: residual
+Fixed mean: 9.9899
+Adaptive mean: 8.8284
+Mean reduction: 11.63%
+Trials favouring adaptive: 96.67%
+Mean paired improvement: 1.1615
+95% bootstrap CI: [0.9509, 1.2994]
+
+S6: Combined dynamics and model mismatch
+-------------------------------------------------------------------------------------
+
+Metric: NRMSE
+Fixed mean: 5.2106
+Adaptive mean: 3.3875
+Mean reduction: 34.99%
+Trials favouring adaptive: 96.67%
+Mean paired improvement: 1.8231
+95% bootstrap CI: [1.4845, 2.0817]
+
+Metric: dynamic
+Fixed mean: 13.5564
+Adaptive mean: 7.7412
+Mean reduction: 42.90%
+Trials favouring adaptive: 100.00%
+Mean paired improvement: 5.8152
+95% bootstrap CI: [5.4779, 6.0849]
+
+Metric: residual
+Fixed mean: 10.0775
+Adaptive mean: 8.8990
+Mean reduction: 11.69%
+Trials favouring adaptive: 96.67%
+Mean paired improvement: 1.1784
+95% bootstrap CI: [0.9785, 1.3093]
+
+
+================================================================================
+EXP10 SIMULATION COMPLETED
+================================================================================
+Generated files:
+1. EXP10_Integrated_Robustness.pdf
+2. EXP10_Integrated_Robustness.png
+3. EXP10_Dynamic_Tracking.pdf
+4. EXP10_Dynamic_Tracking.png
+5. EXP10_EEG_Recovery.pdf
+6. EXP10_EEG_Recovery.png
+7. EXP10_Monte_Carlo.pdf
+8. EXP10_Monte_Carlo.png
+9. EXP10_Results.csv
+10. EXP10_Monte_Carlo_Results.csv

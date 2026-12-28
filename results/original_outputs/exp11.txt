@@ -1,0 +1,409 @@
+Original saved notebook output; not a new rerun.
+
+===========================================================================
+EXP11: OPTIMISED NOISE-ADAPTIVE LOCK-IN
+===========================================================================
+Probe frequency: 37.00 Hz
+Sampling frequency: 3700 Hz
+Peak excitation: 1.00 nA
+Nominal impedance: 153.9345 kOhm
+Nominal phase: -40.3846 deg
+Changed impedance: 99.8345 kOhm
+Fast window: 0.540541 s
+Slow window: 1.081081 s
+Duration: 32.4324 s
+Monte Carlo trials: 100
+
+BALANCED WINDOW VERIFICATION
+-----------------------------------------------------------------
+EXP06: Fast imbalance = 0, Slow imbalance = 0
+EXP09: Fast imbalance = 0, Slow imbalance = 0
+
+===========================================================================
+NUMERICAL SANITY CHECKS
+===========================================================================
+Maximum compiled RC solver error: 1.626e-19 V
+EXP06: Fast co-frequency error = 0.0000000000% | Slow error = 0.0000000000%
+EXP09: Fast co-frequency error = 0.0000000000% | Slow error = 0.0000000000%
+EXP06: Clean stationary NRMSE = 0.004037%
+EXP09: Clean stationary NRMSE = 0.002019%
+Numerical sanity checks passed.
+
+===========================================================================
+DETERMINISTIC ROBUSTNESS VALIDATION
+===========================================================================
+
+S1: Stationary nominal electrode
+---------------------------------------------------------------------------
+EXP06  | Fixed        | NRMSE:   4.623% | Residual:   5.001 uV | Fast:   0.00%
+EXP06  | Percentage   | NRMSE:   9.789% | Residual:  10.524 uV | Fast: 100.00%
+EXP06  | Noise-aware  | NRMSE:   4.623% | Residual:   5.001 uV | Fast:   0.00%
+EXP09  | Fixed        | NRMSE:   8.615% | Residual:   9.310 uV | Fast:   0.00%
+EXP09  | Percentage   | NRMSE:   9.789% | Residual:  10.576 uV | Fast: 100.00%
+EXP09  | Noise-aware  | NRMSE:   8.615% | Residual:   9.310 uV | Fast:   0.00%
+
+S2: Abrupt impedance transitions
+---------------------------------------------------------------------------
+EXP06  | Fixed        | NRMSE:   7.640% | Residual:  11.155 uV | Fast:   0.00%
+EXP06  | Percentage   | NRMSE:  11.039% | Residual:  12.935 uV | Fast: 100.00%
+EXP06  | Noise-aware  | NRMSE:   7.640% | Residual:  11.155 uV | Fast:   0.00%
+EXP09  | Fixed        | NRMSE:  10.633% | Residual:  12.153 uV | Fast:   0.00%
+EXP09  | Percentage   | NRMSE:  11.039% | Residual:  12.520 uV | Fast: 100.00%
+EXP09  | Noise-aware  | NRMSE:  10.633% | Residual:  12.153 uV | Fast:   0.00%
+
+S3: Gradual impedance variation
+---------------------------------------------------------------------------
+EXP06  | Fixed        | NRMSE:   6.040% | Residual:   5.606 uV | Fast:   0.00%
+EXP06  | Percentage   | NRMSE:  12.164% | Residual:  10.704 uV | Fast: 100.00%
+EXP06  | Noise-aware  | NRMSE:   6.040% | Residual:   5.606 uV | Fast:   0.00%
+EXP09  | Fixed        | NRMSE:  10.839% | Residual:   9.621 uV | Fast:   0.00%
+EXP09  | Percentage   | NRMSE:  12.170% | Residual:  10.737 uV | Fast: 100.00%
+EXP09  | Noise-aware  | NRMSE:  10.839% | Residual:   9.621 uV | Fast:   0.00%
+
+S4: Series resistance mismatch
+---------------------------------------------------------------------------
+EXP06  | Fixed        | NRMSE:   4.296% | Residual:   5.343 uV | Fast:   0.00%
+EXP06  | Percentage   | NRMSE:   9.097% | Residual:  10.683 uV | Fast: 100.00%
+EXP06  | Noise-aware  | NRMSE:   4.296% | Residual:   5.343 uV | Fast:   0.00%
+EXP09  | Fixed        | NRMSE:   8.005% | Residual:   9.399 uV | Fast:   0.00%
+EXP09  | Percentage   | NRMSE:   9.097% | Residual:  10.652 uV | Fast: 100.00%
+EXP09  | Noise-aware  | NRMSE:   8.005% | Residual:   9.399 uV | Fast:   0.00%
+
+S5: Additional RC branch
+---------------------------------------------------------------------------
+EXP06  | Fixed        | NRMSE:   4.266% | Residual:   5.088 uV | Fast:   0.00%
+EXP06  | Percentage   | NRMSE:   9.032% | Residual:  10.559 uV | Fast: 100.00%
+EXP06  | Noise-aware  | NRMSE:   4.266% | Residual:   5.088 uV | Fast:   0.00%
+EXP09  | Fixed        | NRMSE:   7.948% | Residual:   9.327 uV | Fast:   0.00%
+EXP09  | Percentage   | NRMSE:   9.032% | Residual:  10.590 uV | Fast: 100.00%
+EXP09  | Noise-aware  | NRMSE:   7.948% | Residual:   9.327 uV | Fast:   0.00%
+
+S6: Dynamic combined mismatch
+---------------------------------------------------------------------------
+EXP06  | Fixed        | NRMSE:   6.440% | Residual:  11.395 uV | Fast:   0.00%
+EXP06  | Percentage   | NRMSE:   9.305% | Residual:  13.140 uV | Fast: 100.00%
+EXP06  | Noise-aware  | NRMSE:   6.440% | Residual:  11.395 uV | Fast:   0.00%
+EXP09  | Fixed        | NRMSE:   8.962% | Residual:  12.260 uV | Fast:   0.00%
+EXP09  | Percentage   | NRMSE:   9.054% | Residual:  12.583 uV | Fast:  77.78%
+EXP09  | Noise-aware  | NRMSE:   8.962% | Residual:  12.260 uV | Fast:   0.00%
+
+===========================================================================
+FREQUENCY SENSITIVITY ANALYSIS
+===========================================================================
+
+EXP06
+Fast worst-case sensitivity: 9.8926%
+Slow worst-case sensitivity: 9.2681%
+Fast 37 Hz error: 0.0000000000%
+Slow 37 Hz error: 0.0000000000%
+
+EXP09
+Fast worst-case sensitivity: 9.8926%
+Slow worst-case sensitivity: 8.8630%
+Fast 37 Hz error: 0.0000000000%
+Slow 37 Hz error: 0.0000000000%
+
+===========================================================================
+NONSTATIONARY PHYSIOLOGICAL PRESERVATION
+===========================================================================
+EXP06  | Fixed        | Retention:  100.447% | Waveform error:   7.840% | Correlation: 0.996951
+EXP06  | Percentage   | Retention:  100.231% | Waveform error:   9.906% | Correlation: 0.995107
+EXP06  | Noise-aware  | Retention:  100.447% | Waveform error:   7.840% | Correlation: 0.996951
+EXP09  | Fixed        | Retention:  100.590% | Waveform error:   6.105% | Correlation: 0.998164
+EXP09  | Percentage   | Retention:  100.739% | Waveform error:   9.959% | Correlation: 0.995104
+EXP09  | Noise-aware  | Retention:  100.590% | Waveform error:   6.105% | Correlation: 0.998164
+
+===========================================================================
+INDEPENDENT PAIRED MONTE CARLO VALIDATION
+===========================================================================
+Completed 1/100 trials | Elapsed: 0.5 s | Estimated remaining: 46.9 s
+Completed 5/100 trials | Elapsed: 2.3 s | Estimated remaining: 44.4 s
+Completed 10/100 trials | Elapsed: 4.6 s | Estimated remaining: 41.0 s
+Completed 15/100 trials | Elapsed: 7.1 s | Estimated remaining: 40.2 s
+Completed 20/100 trials | Elapsed: 9.3 s | Estimated remaining: 37.3 s
+Completed 25/100 trials | Elapsed: 11.6 s | Estimated remaining: 34.9 s
+Completed 30/100 trials | Elapsed: 14.0 s | Estimated remaining: 32.6 s
+Completed 35/100 trials | Elapsed: 16.3 s | Estimated remaining: 30.2 s
+Completed 40/100 trials | Elapsed: 18.7 s | Estimated remaining: 28.1 s
+Completed 45/100 trials | Elapsed: 21.0 s | Estimated remaining: 25.7 s
+Completed 50/100 trials | Elapsed: 23.2 s | Estimated remaining: 23.2 s
+Completed 55/100 trials | Elapsed: 25.6 s | Estimated remaining: 21.0 s
+Completed 60/100 trials | Elapsed: 28.1 s | Estimated remaining: 18.7 s
+Completed 65/100 trials | Elapsed: 30.5 s | Estimated remaining: 16.4 s
+Completed 70/100 trials | Elapsed: 32.9 s | Estimated remaining: 14.1 s
+Completed 75/100 trials | Elapsed: 35.3 s | Estimated remaining: 11.8 s
+Completed 80/100 trials | Elapsed: 37.6 s | Estimated remaining: 9.4 s
+Completed 85/100 trials | Elapsed: 40.1 s | Estimated remaining: 7.1 s
+Completed 90/100 trials | Elapsed: 42.6 s | Estimated remaining: 4.7 s
+Completed 95/100 trials | Elapsed: 44.9 s | Estimated remaining: 2.4 s
+Completed 100/100 trials | Elapsed: 47.2 s | Estimated remaining: 0.0 s
+
+===========================================================================
+PAIRED STATISTICAL COMPARISON
+===========================================================================
+
+S2 | EXP06 | Fixed vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   8.3179 | New:   6.7352 | Reduction:   19.03%
+  95% paired CI: [1.3558, 1.7973]
+  Trials favouring proposed: 83.00%
+Stationary        | Base:   3.4620 | New:   3.4620 | Reduction:    0.00%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+Dynamic           | Base:  20.9357 | New:  15.9095 | Reduction:   24.01%
+  95% paired CI: [4.3087, 5.7460]
+  Trials favouring proposed: 83.00%
+Residual_uV       | Base:  10.2585 | New:   9.2912 | Reduction:    9.43%
+  95% paired CI: [0.8458, 1.0869]
+  Trials favouring proposed: 83.00%
+Stationary_fast   | Base:   0.0000 | New:   0.0000 | Reduction:     nan%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+
+S2 | EXP06 | Percentage vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   6.9697 | New:   6.7352 | Reduction:    3.36%
+  95% paired CI: [0.0341, 0.4657]
+  Trials favouring proposed: 65.00%
+Stationary        | Base:   4.3875 | New:   3.4620 | Reduction:   21.09%
+  95% paired CI: [0.5886, 1.3007]
+  Trials favouring proposed: 48.00%
+Dynamic           | Base:  14.6324 | New:  15.9095 | Reduction:   -8.73%
+  95% paired CI: [-1.7633, -0.8111]
+  Trials favouring proposed: 48.00%
+Residual_uV       | Base:   9.4694 | New:   9.2912 | Reduction:    1.88%
+  95% paired CI: [0.0152, 0.3764]
+  Trials favouring proposed: 65.00%
+Stationary_fast   | Base:  25.8986 | New:   0.0000 | Reduction:  100.00%
+  95% paired CI: [19.0610, 33.6650]
+  Trials favouring proposed: 52.00%
+
+S2 | EXP09 | Fixed vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   8.2466 | New:   6.6082 | Reduction:   19.87%
+  95% paired CI: [1.4028, 1.8512]
+  Trials favouring proposed: 80.00%
+Stationary        | Base:   3.1008 | New:   3.1008 | Reduction:    0.00%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+Dynamic           | Base:  21.0328 | New:  15.8892 | Reduction:   24.46%
+  95% paired CI: [4.4443, 5.8730]
+  Trials favouring proposed: 80.00%
+Residual_uV       | Base:  10.2781 | New:   9.2682 | Reduction:    9.83%
+  95% paired CI: [0.8812, 1.1289]
+  Trials favouring proposed: 80.00%
+Stationary_fast   | Base:   0.0000 | New:   0.0000 | Reduction:     nan%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+
+S2 | EXP09 | Percentage vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   6.8511 | New:   6.6082 | Reduction:    3.55%
+  95% paired CI: [-0.0350, 0.5852]
+  Trials favouring proposed: 70.00%
+Stationary        | Base:   4.0866 | New:   3.1008 | Reduction:   24.12%
+  95% paired CI: [0.5596, 1.4599]
+  Trials favouring proposed: 49.00%
+Dynamic           | Base:  14.4654 | New:  15.8892 | Reduction:   -9.84%
+  95% paired CI: [-1.9258, -0.9390]
+  Trials favouring proposed: 56.00%
+Residual_uV       | Base:   9.4659 | New:   9.2682 | Reduction:    2.09%
+  95% paired CI: [-0.0182, 0.4506]
+  Trials favouring proposed: 70.00%
+Stationary_fast   | Base:  24.0768 | New:   0.0000 | Reduction:  100.00%
+  95% paired CI: [16.9650, 31.7873]
+  Trials favouring proposed: 51.00%
+
+S6 | EXP06 | Fixed vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   6.9981 | New:   5.6671 | Reduction:   19.02%
+  95% paired CI: [1.1460, 1.5174]
+  Trials favouring proposed: 83.00%
+Stationary        | Base:   2.9162 | New:   2.9162 | Reduction:    0.00%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+Dynamic           | Base:  17.4507 | New:  13.2628 | Reduction:   24.00%
+  95% paired CI: [3.6082, 4.7859]
+  Trials favouring proposed: 83.00%
+Residual_uV       | Base:  10.5103 | New:   9.5691 | Reduction:    8.96%
+  95% paired CI: [0.8229, 1.0541]
+  Trials favouring proposed: 83.00%
+Stationary_fast   | Base:   0.0000 | New:   0.0000 | Reduction:     nan%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+
+S6 | EXP06 | Percentage vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   5.8034 | New:   5.6671 | Reduction:    2.35%
+  95% paired CI: [-0.0353, 0.3369]
+  Trials favouring proposed: 62.00%
+Stationary        | Base:   3.5519 | New:   2.9162 | Reduction:   17.90%
+  95% paired CI: [0.3627, 0.9428]
+  Trials favouring proposed: 37.00%
+Dynamic           | Base:  12.2561 | New:  13.2628 | Reduction:   -8.21%
+  95% paired CI: [-1.4140, -0.6268]
+  Trials favouring proposed: 50.00%
+Residual_uV       | Base:   9.7089 | New:   9.5691 | Reduction:    1.44%
+  95% paired CI: [-0.0260, 0.3388]
+  Trials favouring proposed: 58.00%
+Stationary_fast   | Base:  18.8727 | New:   0.0000 | Reduction:  100.00%
+  95% paired CI: [12.3696, 25.4770]
+  Trials favouring proposed: 42.00%
+
+S6 | EXP09 | Fixed vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   6.9391 | New:   5.5610 | Reduction:   19.86%
+  95% paired CI: [1.1885, 1.5553]
+  Trials favouring proposed: 80.00%
+Stationary        | Base:   2.6125 | New:   2.6125 | Reduction:    0.00%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+Dynamic           | Base:  17.5316 | New:  13.2453 | Reduction:   24.45%
+  95% paired CI: [3.6694, 4.8670]
+  Trials favouring proposed: 80.00%
+Residual_uV       | Base:  10.4031 | New:   9.4082 | Reduction:    9.56%
+  95% paired CI: [0.8756, 1.1163]
+  Trials favouring proposed: 80.00%
+Stationary_fast   | Base:   0.0000 | New:   0.0000 | Reduction:     nan%
+  95% paired CI: [0.0000, 0.0000]
+  Trials favouring proposed: 0.00%
+
+S6 | EXP09 | Percentage vs Noise-aware
+-----------------------------------------------------------------
+NRMSE             | Base:   5.7399 | New:   5.5610 | Reduction:    3.12%
+  95% paired CI: [-0.0493, 0.4525]
+  Trials favouring proposed: 66.00%
+Stationary        | Base:   3.3593 | New:   2.6125 | Reduction:   22.23%
+  95% paired CI: [0.4115, 1.1810]
+  Trials favouring proposed: 35.00%
+Dynamic           | Base:  12.1259 | New:  13.2453 | Reduction:   -9.23%
+  95% paired CI: [-1.5239, -0.7546]
+  Trials favouring proposed: 56.00%
+Residual_uV       | Base:   9.5766 | New:   9.4082 | Reduction:    1.76%
+  95% paired CI: [-0.0407, 0.4172]
+  Trials favouring proposed: 69.00%
+Stationary_fast   | Base:  18.9378 | New:   0.0000 | Reduction:  100.00%
+  95% paired CI: [12.2812, 25.9069]
+  Trials favouring proposed: 39.00%
+
+===========================================================================
+EXP06 VS EXP09 CODE COMPARISON
+===========================================================================
+S2 | Fixed        | NRMSE        | EXP06: 8.3179 | EXP09: 8.2466
+S2 | Fixed        | Dynamic      | EXP06: 20.9357 | EXP09: 21.0328
+S2 | Fixed        | Residual_uV  | EXP06: 10.2585 | EXP09: 10.2781
+S2 | Percentage   | NRMSE        | EXP06: 6.9697 | EXP09: 6.8511
+S2 | Percentage   | Dynamic      | EXP06: 14.6324 | EXP09: 14.4654
+S2 | Percentage   | Residual_uV  | EXP06: 9.4694 | EXP09: 9.4659
+S2 | Noise-aware  | NRMSE        | EXP06: 6.7352 | EXP09: 6.6082
+S2 | Noise-aware  | Dynamic      | EXP06: 15.9095 | EXP09: 15.8892
+S2 | Noise-aware  | Residual_uV  | EXP06: 9.2912 | EXP09: 9.2682
+S6 | Fixed        | NRMSE        | EXP06: 6.9981 | EXP09: 6.9391
+S6 | Fixed        | Dynamic      | EXP06: 17.4507 | EXP09: 17.5316
+S6 | Fixed        | Residual_uV  | EXP06: 10.5103 | EXP09: 10.4031
+S6 | Percentage   | NRMSE        | EXP06: 5.8034 | EXP09: 5.7399
+S6 | Percentage   | Dynamic      | EXP06: 12.2561 | EXP09: 12.1259
+S6 | Percentage   | Residual_uV  | EXP06: 9.7089 | EXP09: 9.5766
+S6 | Noise-aware  | NRMSE        | EXP06: 5.6671 | EXP09: 5.5610
+S6 | Noise-aware  | Dynamic      | EXP06: 13.2628 | EXP09: 13.2453
+S6 | Noise-aware  | Residual_uV  | EXP06: 9.5691 | EXP09: 9.4082
+
+===========================================================================
+TRACKING LATENCY AND SUCCESS RATE
+===========================================================================
+S2 | EXP06 | Fixed        | Down: 1789.8 ms (93.0%) | Up: 1700.3 ms (99.0%)
+S2 | EXP06 | Percentage   | Down: 1312.5 ms (86.0%) | Up: 1260.6 ms (95.0%)
+S2 | EXP06 | Noise-aware  | Down: 1332.0 ms (93.0%) | Up: 1299.3 ms (99.0%)
+S2 | EXP09 | Fixed        | Down: 1780.1 ms (92.0%) | Up: 1700.3 ms (99.0%)
+S2 | EXP09 | Percentage   | Down: 1320.0 ms (86.0%) | Up: 1279.7 ms (95.0%)
+S2 | EXP09 | Noise-aware  | Down: 1353.1 ms (92.0%) | Up: 1312.6 ms (99.0%)
+S6 | EXP06 | Fixed        | Down: 1761.7 ms (97.0%) | Up: 1613.6 ms (99.0%)
+S6 | EXP06 | Percentage   | Down: 1286.1 ms (93.0%) | Up: 1218.4 ms (96.0%)
+S6 | EXP06 | Noise-aware  | Down: 1305.7 ms (97.0%) | Up: 1279.7 ms (99.0%)
+S6 | EXP09 | Fixed        | Down: 1760.9 ms (98.0%) | Up: 1613.6 ms (99.0%)
+S6 | EXP09 | Percentage   | Down: 1286.4 ms (92.0%) | Up: 1223.2 ms (96.0%)
+S6 | EXP09 | Noise-aware  | Down: 1323.7 ms (98.0%) | Up: 1269.6 ms (99.0%)
+
+===========================================================================
+FINAL ARCHITECTURE COMPARISON
+===========================================================================
+                    NRMSE  Stationary  Dynamic  Magnitude_RMSE_kOhm  Phase_RMSE_deg  Residual_uV  Suppression_dB  Stationary_fast  Dynamic_fast  Acceptance
+Code  Method                                                                                                                                               
+EXP06 Fixed        7.6580      3.1891  19.1932               8.7056          3.0233      10.3844         20.0216           0.0000        0.0000       100.0
+      Noise-aware  6.2012      3.1891  14.5861               6.9914          2.4747       9.4302         20.9142           0.0000       54.2321       100.0
+      Percentage   6.3865      3.9697  13.4442               7.0676          2.6215       9.5891         20.8149          22.3857       95.9286       100.0
+EXP09 Fixed        7.5928      2.8566  19.2822               8.7343          2.9557      10.3406         20.1177           0.0000        0.0000       100.0
+      Noise-aware  6.0846      2.8566  14.5673               6.9252          2.4056       9.3382         21.0668           0.0000       53.4464       100.0
+      Percentage   6.2955      3.7230  13.2957               6.9780          2.5785       9.5213         20.9631          21.5073       96.8214       100.0
+
+===========================================================================
+BEST PERFORMING CONFIGURATIONS
+===========================================================================
+Lowest NRMSE: EXP09 Noise-aware | 6.0846
+Lowest Stationary: EXP09 Fixed | 2.8566
+Lowest Dynamic: EXP09 Percentage | 13.2957
+Lowest Residual_uV: EXP09 Noise-aware | 9.3382
+Highest probe suppression: EXP09 Noise-aware | 21.0668 dB
+
+===========================================================================
+NONSTATIONARY PHYSIOLOGICAL SUMMARY
+===========================================================================
+ Code      Method  RMS_retention_percent  Waveform_NRMSE_percent  Correlation
+EXP06       Fixed               100.4468                  7.8398       0.9970
+EXP06  Percentage               100.2311                  9.9065       0.9951
+EXP06 Noise-aware               100.4468                  7.8398       0.9970
+EXP09       Fixed               100.5899                  6.1053       0.9982
+EXP09  Percentage               100.7394                  9.9595       0.9951
+EXP09 Noise-aware               100.5899                  6.1053       0.9982
+
+===========================================================================
+TRACKING LATENCY SUMMARY
+===========================================================================
+Scenario  Code      Method  Down_success_percent  Up_success_percent  Down_median_ms  Up_median_ms
+      S2 EXP06       Fixed                  93.0                99.0       1789.7619     1700.3448
+      S2 EXP06  Percentage                  86.0                95.0       1312.5328     1260.6365
+      S2 EXP06 Noise-aware                  93.0                99.0       1332.0104     1299.3243
+      S2 EXP09       Fixed                  92.0                99.0       1780.1451     1700.3448
+      S2 EXP09  Percentage                  86.0                95.0       1320.0297     1279.7124
+      S2 EXP09 Noise-aware                  92.0                99.0       1353.1267     1312.6273
+      S6 EXP06       Fixed                  97.0                99.0       1761.7153     1613.6356
+      S6 EXP06  Percentage                  93.0                96.0       1286.1311     1218.3635
+      S6 EXP06 Noise-aware                  97.0                99.0       1305.6987     1279.7124
+      S6 EXP09       Fixed                  98.0                99.0       1760.9254     1613.6356
+      S6 EXP09  Percentage                  92.0                96.0       1286.4273     1223.2200
+      S6 EXP09 Noise-aware                  98.0                99.0       1323.6761     1269.5835
+
+===========================================================================
+EXP11 SIMULATION COMPLETED SUCCESSFULLY
+===========================================================================
+Total execution time: 101.29 seconds
+Completed Monte Carlo trials: 100
+Monte Carlo architecture evaluations: 1200
+Results directory: EXP11_Results
+
+Generated files:
+EXP11_Cross_Code_Comparison.csv
+EXP11_Deterministic_Results.csv
+EXP11_Deterministic_Robustness.pdf
+EXP11_Deterministic_Robustness.png
+EXP11_Dynamic_Tracking.pdf
+EXP11_Dynamic_Tracking.png
+EXP11_Final_Architecture_Summary.csv
+EXP11_Frequency_Sensitivity.csv
+EXP11_Frequency_Sensitivity.pdf
+EXP11_Frequency_Sensitivity.png
+EXP11_MC_Checkpoint.csv
+EXP11_Monte_Carlo.pdf
+EXP11_Monte_Carlo.png
+EXP11_Monte_Carlo_Results.csv
+EXP11_Noise_Adaptive_Switching.pdf
+EXP11_Noise_Adaptive_Switching.png
+EXP11_Paired_Validation.pdf
+EXP11_Paired_Validation.png
+EXP11_Physiological_Preservation.csv
+EXP11_Physiological_Preservation.pdf
+EXP11_Physiological_Preservation.png
+EXP11_Preservation_Metrics.pdf
+EXP11_Preservation_Metrics.png
+EXP11_Statistical_Summary.csv
+EXP11_Tracking_Latency.csv

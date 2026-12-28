@@ -1,0 +1,38 @@
+Original saved notebook output; not a new rerun.
+
+EXP06: PHASE-CODED LOCK-IN
+==================================================
+Reference magnitude: 153.9345 kOhm
+Reference phase: -40.3846 deg
+Estimation window: 1.0811 s
+Retained samples: 90.0%
+
+CONVENTIONAL
+-----------------------------------
+Magnitude: 163.9568 kOhm
+Phase: -34.1133 deg
+Complex bias: 13.0333%
+Complex NRMSE: 13.0472%
+Magnitude RMSE: 10.0348 kOhm
+Phase RMSE: 6.2780 deg
+
+PROPOSED CODED
+-----------------------------------
+Magnitude: 153.8551 kOhm
+Phase: -40.3538 deg
+Complex bias: 0.0746%
+Complex NRMSE: 1.6915%
+Magnitude RMSE: 1.8779 kOhm
+Phase RMSE: 0.6710 deg
+
+COMPARATIVE PERFORMANCE
+-----------------------------------
+NRMSE improvement: 7.71x
+NRMSE reduction: 87.04%
+Conventional clean NRMSE: 0.000000%
+Coded clean NRMSE: 0.003993%
+
+ISOLATED CO-FREQUENCY INTERFERENCE
+-----------------------------------
+Conventional error at 37 Hz: 12.992536%
+Coded error at 37 Hz: 0.000000%

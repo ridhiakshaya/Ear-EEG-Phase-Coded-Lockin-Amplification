@@ -1,0 +1,24 @@
+Original saved notebook output; not a new rerun.
+
+CORRECTED EXP05(C)
+=============================================
+Initial magnitude: 153.9345 kOhm
+Initial phase: -40.3846 deg
+Final magnitude: 99.8345 kOhm
+Final phase: -22.5160 deg
+
+Narrow filter
+Stage cutoff: 1.001 Hz
+Intrinsic tracking time: 0.7550 s
+Clean NRMSE: 0.0176%
+Contaminated NRMSE: 0.7031%
+Estimated final magnitude: 99.8714 kOhm
+Estimated final phase: -22.5582 deg
+
+Wide filter
+Stage cutoff: 5.005 Hz
+Intrinsic tracking time: 0.1500 s
+Clean NRMSE: 0.4391%
+Contaminated NRMSE: 7.6345%
+Estimated final magnitude: 99.8870 kOhm
+Estimated final phase: -22.5502 deg

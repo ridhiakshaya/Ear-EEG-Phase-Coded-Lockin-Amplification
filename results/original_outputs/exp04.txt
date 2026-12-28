@@ -1,0 +1,14 @@
+Original saved notebook output; not a new rerun.
+
+EXP04: CONTAMINATED SIGNAL ESTIMATION
+=============================================
+True magnitude: 153.9345 kOhm
+Estimated magnitude: 153.9518 kOhm
+True phase: -40.3846 deg
+Estimated phase: -40.4046 deg
+Complex bias: 0.0366%
+Complex NRMSE: 0.4620%
+Magnitude RMSE: 0.5049 kOhm
+Phase RMSE: 0.1864 deg
+I average: 58.6161 uV
+Q average: 49.8943 uV
