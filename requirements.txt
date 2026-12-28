@@ -1,0 +1,6 @@
+# Exact original package versions were not printed in the notebook.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+jupyterlab>=4.0

@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+generated/
+EXP11_Results/
+*.raw
+*.op.raw
+*.db
+*.log
+*.net
+*.bak
+.DS_Store
+Thumbs.db
