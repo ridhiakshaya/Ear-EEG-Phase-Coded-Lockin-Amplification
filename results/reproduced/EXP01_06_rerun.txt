@@ -1,0 +1,101 @@
+ANALYTICAL ETI REFERENCE
+Frequency: 37 Hz
+Magnitude: 153.9345 kOhm
+Phase: -40.3846 degrees
+
+LTSPICE I/Q RECONSTRUCTION
+Magnitude: 153.9313 kOhm
+Phase: -40.3858 degrees
+Complex relative error: 0.002918%
+EXP04: CONTAMINATED SIGNAL ESTIMATION
+=============================================
+True magnitude: 153.9345 kOhm
+Estimated magnitude: 153.9518 kOhm
+True phase: -40.3846 deg
+Estimated phase: -40.4046 deg
+Complex bias: 0.0366%
+Complex NRMSE: 0.4620%
+Magnitude RMSE: 0.5049 kOhm
+Phase RMSE: 0.1864 deg
+I average: 58.6161 uV
+Q average: 49.8943 uV
+A. FREQUENCY OVERLAP
+---------------------------------------------
+ 25.0 Hz : 0.0898% error
+ 30.0 Hz : 0.2603% error
+ 35.0 Hz : 2.6025% error
+ 36.0 Hz : 6.5026% error
+ 36.5 Hz : 10.3981% error
+ 37.0 Hz : 12.9925% error
+ 37.5 Hz : 10.3981% error
+ 38.0 Hz : 6.5026% error
+ 39.0 Hz : 2.6025% error
+ 40.0 Hz : 1.3015% error
+ 50.0 Hz : 0.0765% error
+
+B. INTEGRATION TIME AND SNR
+---------------------------------------------
+T=0.108 s | NRMSE=0.3182% | SNR=49.95 dB
+T=0.270 s | NRMSE=0.2143% | SNR=53.38 dB
+T=0.541 s | NRMSE=0.1419% | SNR=56.96 dB
+T=1.000 s | NRMSE=0.1015% | SNR=59.87 dB
+T=2.000 s | NRMSE=0.0712% | SNR=62.95 dB
+T=4.000 s | NRMSE=0.0500% | SNR=66.02 dB
+CORRECTED EXP05(C)
+=============================================
+Initial magnitude: 153.9345 kOhm
+Initial phase: -40.3846 deg
+Final magnitude: 99.8345 kOhm
+Final phase: -22.5160 deg
+
+Narrow filter
+Stage cutoff: 1.001 Hz
+Intrinsic tracking time: 0.7550 s
+Clean NRMSE: 0.0176%
+Contaminated NRMSE: 0.7031%
+Estimated final magnitude: 99.8714 kOhm
+Estimated final phase: -22.5582 deg
+
+Wide filter
+Stage cutoff: 5.005 Hz
+Intrinsic tracking time: 0.1500 s
+Clean NRMSE: 0.4391%
+Contaminated NRMSE: 7.6345%
+Estimated final magnitude: 99.8870 kOhm
+Estimated final phase: -22.5502 deg
+EXP06: PHASE-CODED LOCK-IN
+==================================================
+Reference magnitude: 153.9345 kOhm
+Reference phase: -40.3846 deg
+Estimation window: 1.0811 s
+Retained samples: 90.0%
+
+CONVENTIONAL
+-----------------------------------
+Magnitude: 163.9568 kOhm
+Phase: -34.1133 deg
+Complex bias: 13.0333%
+Complex NRMSE: 13.0472%
+Magnitude RMSE: 10.0348 kOhm
+Phase RMSE: 6.2780 deg
+
+PROPOSED CODED
+-----------------------------------
+Magnitude: 153.8551 kOhm
+Phase: -40.3538 deg
+Complex bias: 0.0746%
+Complex NRMSE: 1.6915%
+Magnitude RMSE: 1.8779 kOhm
+Phase RMSE: 0.6710 deg
+
+COMPARATIVE PERFORMANCE
+-----------------------------------
+NRMSE improvement: 7.71x
+NRMSE reduction: 87.04%
+Conventional clean NRMSE: 0.000000%
+Coded clean NRMSE: 0.003993%
+
+ISOLATED CO-FREQUENCY INTERFERENCE
+-----------------------------------
+Conventional error at 37 Hz: 12.992536%
+Coded error at 37 Hz: 0.000000%
